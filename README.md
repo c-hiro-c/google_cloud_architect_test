@@ -1,2 +1,24 @@
-# google_cloud_architect_test
-Google cloud architectの試験対策
+# Google Cloud PCA 試験対策ノート
+
+Google Cloud Professional Cloud Architect（PCA）の問題演習を、あとから「なぜその答えなのか」まで復習できる形で蓄積するリポジトリです。
+
+## 見方
+
+- [`questions/`](questions/): 問題セット単位の全問解説と重要語
+- [`mistakes/間違えた問題.md`](mistakes/間違えた問題.md): 誤答だけを集めた復習リスト
+- [`services/`](services/): 問題に登場したサービス・機能ごとの知識ノート
+
+## 学習状況
+
+| 問題セット | 得点 | 誤答 |
+|---|---:|---|
+| [模擬試験02（I-10）](questions/模擬試験02_I-10.md) | 50%（5/10） | 問4、5、7、8、9 |
+
+## 今後の追加ルール
+
+1. 新しい結果を `questions/` に追加する。
+2. 誤答を `mistakes/間違えた問題.md` に追記する。
+3. 初登場の機能は `services/<機能名>/README.md` を作る。
+4. 既出機能は既存ノートへ、比較・判断基準・ひっかけポイントを追記する。
+
+> 注: 問題文の古いコマンドや旧名称は、出題意図を残したうえで現行仕様も併記します。
